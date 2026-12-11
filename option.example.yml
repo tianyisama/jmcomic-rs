@@ -1,0 +1,32 @@
+log: false
+dir_rule:
+  base_dir: ./webp
+  rule: Bd_Ajmbook_Pid
+download:
+  cache: true
+  image:
+    decode: true
+    suffix: .jpg
+  threading:
+    photo: 1
+    image: 4
+client:
+  impl: api
+  retry_times: 2
+  postman:
+    meta_data:
+      timeout: 30
+plugins: {}
+
+# Optional login: replace placeholders only in your local option.yml.
+# plugins:
+#   after_init:
+#     - plugin: login
+#       kwargs:
+#         username: your_username
+#         password: your_password
+
+# cover=true requires cover_up/cover_up.png or JM_COVER_FILE.
+# Runtime limits: JM_IMAGE_THREADS=4, JM_DECODE_THREADS=2,
+# JM_GENERATION_WORKERS=1, JM_CONNECTION_LIMIT=64.
+# Set JM_QPDF_LIBRARY to a QPDF shared library if system discovery is unavailable.

@@ -1,0 +1,14 @@
+/target/
+/dist/
+/native/
+/lib/
+/option.yml
+/.jmapi*.json
+/.jmapi*.bak
+/pdf/
+/webp/
+/cover_up/
+*.log
+*.pyc
+__pycache__/
+[Rr][Ee][Aa][Dd][Mm][Ee]*
